@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+
+# Models (too large for git)
+models/
+
+# Built artifacts
+whisper.cpp/
+Dictation.app/
+
+# User config
+config.json
+
+# Logs
+*.log
+*.err
